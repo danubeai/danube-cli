@@ -1,0 +1,33 @@
+{
+  "name": "danube-cli",
+  "version": "0.2.8",
+  "description": "Danube CLI — agent-first tool infrastructure for AI agents",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danubeai/danube-cli"
+  },
+  "keywords": ["danube", "cli", "ai", "tools", "mcp", "agent"],
+  "bin": {
+    "danube": "./dist/danube.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "bun run bin/danube.ts",
+    "build": "bash scripts/build.sh",
+    "prepublishOnly": "npm run build",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  }
+}
